@@ -1,5 +1,6 @@
 node_modules
 .next
+.tsupgrader
 out
 build
 .env*

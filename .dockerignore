@@ -1,0 +1,30 @@
+# Git and local development
+.git
+.gitignore
+.vscode
+.idea
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies and build output
+node_modules
+**/node_modules
+.next
+**/.next
+target
+**/target
+coverage
+**/coverage
+
+# Logs and temporary files
+*.log
+*.tmp
+*.backup
+.DS_Store
+
+# Local storage and uploaded files
+var
+storage

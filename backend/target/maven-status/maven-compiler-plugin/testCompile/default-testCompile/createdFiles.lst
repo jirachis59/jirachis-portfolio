@@ -1,0 +1,14 @@
+com\jirachis\portfolio\security\TokenRevocationServiceTest.class
+com\jirachis\portfolio\security\JwtRevocationRestartPostgresIT.class
+com\jirachis\portfolio\PortfolioApiApplicationTests.class
+com\jirachis\portfolio\security\JwtRevocationPostgresIT.class
+com\jirachis\portfolio\security\ProductionSecurityProfileTest.class
+com\jirachis\portfolio\auth\AuthControllerLogoutFailureTest.class
+com\jirachis\portfolio\security\JwtAuthenticationFilterTest.class
+com\jirachis\portfolio\common\InMemoryRateLimiterTest.class
+com\jirachis\portfolio\common\InMemoryRateLimiterTest$MutableClock.class
+com\jirachis\portfolio\security\JwtRevocationRestartPostgresIT$TrackingCookieHandler.class
+com\jirachis\portfolio\security\ProductionSecurityConfigurationValidatorTest.class
+com\jirachis\portfolio\admin\AdminBootstrapConfigurationTest.class
+com\jirachis\portfolio\security\JwtRevocationPostgresIT$CsrfRequest.class
+com\jirachis\portfolio\security\ProductionSecurityProfileTest$TestConfiguration.class

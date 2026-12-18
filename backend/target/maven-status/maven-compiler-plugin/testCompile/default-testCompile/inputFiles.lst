@@ -1,0 +1,10 @@
+C:\Users\horo\Desktop\jirachis-portfolio\backend\src\test\java\com\jirachis\portfolio\admin\AdminBootstrapConfigurationTest.java
+C:\Users\horo\Desktop\jirachis-portfolio\backend\src\test\java\com\jirachis\portfolio\auth\AuthControllerLogoutFailureTest.java
+C:\Users\horo\Desktop\jirachis-portfolio\backend\src\test\java\com\jirachis\portfolio\common\InMemoryRateLimiterTest.java
+C:\Users\horo\Desktop\jirachis-portfolio\backend\src\test\java\com\jirachis\portfolio\PortfolioApiApplicationTests.java
+C:\Users\horo\Desktop\jirachis-portfolio\backend\src\test\java\com\jirachis\portfolio\security\JwtAuthenticationFilterTest.java
+C:\Users\horo\Desktop\jirachis-portfolio\backend\src\test\java\com\jirachis\portfolio\security\JwtRevocationPostgresIT.java
+C:\Users\horo\Desktop\jirachis-portfolio\backend\src\test\java\com\jirachis\portfolio\security\JwtRevocationRestartPostgresIT.java
+C:\Users\horo\Desktop\jirachis-portfolio\backend\src\test\java\com\jirachis\portfolio\security\ProductionSecurityConfigurationValidatorTest.java
+C:\Users\horo\Desktop\jirachis-portfolio\backend\src\test\java\com\jirachis\portfolio\security\ProductionSecurityProfileTest.java
+C:\Users\horo\Desktop\jirachis-portfolio\backend\src\test\java\com\jirachis\portfolio\security\TokenRevocationServiceTest.java
