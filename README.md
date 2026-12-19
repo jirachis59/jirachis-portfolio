@@ -2,6 +2,7 @@
 
 A responsive, recruiter-focused personal portfolio built with Next.js 16, React 19, TypeScript, Tailwind CSS 4, Motion, and Lucide React.
 
+<<<<<<< HEAD
 ## Public portfolio (Windows PowerShell)
 
 ```powershell
@@ -102,3 +103,6 @@ multi-instance production deployment without replacement/configuration.
 4. Replace `https://example.com` in `app/layout.tsx` with your final deployed domain after deployment.
 5. Contact submissions are stored in the backend inbox; configure a separate
    server-side email service if email notifications are required.
+=======
+
+>>>>>>> 17750e5dd15af7d1c546aa7fce095e78ef56854d
